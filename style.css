@@ -12,3 +12,16 @@
   box-sizing: border-box;
   background-color: white;
 }
+
+#reset-btn {
+  display: flex;
+  justify-content: center;
+  width: 200px;
+  height: 50px;
+  display: block;
+  margin: 0 auto;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #2d662f;
+  color: white;
+}
